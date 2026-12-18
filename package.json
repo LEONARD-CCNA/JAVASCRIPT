@@ -1,16 +1,16 @@
 {
   "name": "leon-js",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "description": "Rule-based customer support chatbot built with Node.js and Express",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["chatbot", "express", "nodejs"],
+  "author": "Leonard Kiprotich",
   "license": "ISC",
-  "description": "",
   "dependencies": {
-    "body-parser": "^1.20.3",
     "express": "^4.21.1"
   },
   "devDependencies": {
