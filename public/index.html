@@ -3,19 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Customer Support Chatbot</title>
+    <title>Customer support chat</title>
+    <link rel="icon" href="icon.svg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="chat-container">
-        <h2>Support Chatbot</h2>
-        <div id="chat-box"></div>
+    <main class="chat">
+        <header>
+            <h1>Customer support</h1>
+            <p>Bookings, prices, refunds. Replies straight away.</p>
+        </header>
+        <div id="chat-box" role="log" aria-live="polite" aria-label="Conversation"></div>
+        <div id="suggestions" aria-label="Suggested messages"></div>
         <form id="chat-form">
-            <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required>
+            <label class="hidden" for="user-input">Your message</label>
+            <input type="text" id="user-input" placeholder="Type a message" autocomplete="off" maxlength="500" required>
             <button type="submit" id="send-btn">Send</button>
         </form>
-    </div>
-
+    </main>
+    <noscript>This chat needs JavaScript. You can also email support@example.com.</noscript>
     <script src="app.js"></script>
 </body>
 </html>
